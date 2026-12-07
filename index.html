@@ -1,29 +1,1002 @@
 <!doctype html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>PrinceVicky Tech — Web Development &amp; Brand Design Studio</title>
+    <title>PrinceVicky Tech — Web Development Studio</title>
     <meta
       name="description"
-      content="Portfolio of PrinceVicky Tech — a Nigerian graphic designer and web developer crafting bold brand identities, flyers, portraits and modern websites."
+      content="PrinceVicky Tech is a web development company building fast, responsive websites, web applications, and digital platforms for businesses and organizations."
     />
     <meta property="og:title" content="PrinceVicky Tech" />
     <meta
       property="og:description"
-      content="Portfolio of PrinceVicky Tech — a Nigerian graphic designer and web developer crafting bold brand identities, flyers, portraits and modern websites."
+      content="PrinceVicky Tech is a web development company building fast, responsive websites, web applications, and digital platforms for businesses and organizations."
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Preload critical logo and hero visuals so all images appear immediately -->
+    <link
+      rel="preload"
+      as="image"
+      href="./assets/aistudio/PRINCE_VICKKY_TECH_0f7cd40e.png"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="./assets/images/video_slide_engineering_1796675199001.jpg"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="./assets/images/video_slide_design_1796675198485.jpg"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="./assets/images/video_slide_launch_1796675198282.jpg"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="./assets/images/project_university_web_1796675198896.jpg"
+    />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="./style.css" />
   </head>
-  <body class="bg-white text-[#0A1633] antialiased selection:bg-[#1D4ED8]/15 selection:text-[#081A4B]">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body>
+    <!-- ================= HEADER / TOP BAR ================= -->
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a
+          href="#home"
+          aria-label="PrinceVicky Tech home"
+          class="brand-link"
+        >
+          <span class="brand-logo-wrap brand-logo-header">
+            <img
+              src="./assets/aistudio/PRINCE_VICKKY_TECH_0f7cd40e.png"
+              alt="PrinceVicky Tech official logo"
+              class="brand-logo-img"
+            />
+          </span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="desktop-nav">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#about" class="nav-link">Services</a>
+          <a href="#blog" class="nav-link">Journal</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-primary btn-header desktop-only">
+            Start a Project
+          </a>
+
+          <button
+            type="button"
+            id="mobileMenuBtn"
+            class="icon-btn mobile-only"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+          >
+            <svg
+              id="menuIconOpen"
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+            <svg
+              id="menuIconClose"
+              class="icon hidden"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-drawer hidden" id="mobileDrawer">
+        <nav aria-label="Mobile navigation" class="mobile-nav">
+          <a href="#home" class="mobile-nav-link">Home</a>
+          <a href="#projects" class="mobile-nav-link">Projects</a>
+          <a href="#about" class="mobile-nav-link">Services</a>
+          <a href="#blog" class="mobile-nav-link">Journal</a>
+          <a href="#contact" class="mobile-nav-link">Contact</a>
+          <a href="#contact" class="btn btn-primary mobile-cta">
+            Start a Project
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- ================= HERO WITH WEB DEV VIDEO CAROUSEL ================= -->
+      <section id="home" class="hero-section">
+        <div class="container">
+          <div class="hero-grid">
+            <!-- Left Column: Proposition & Primary CTA -->
+            <div class="hero-copy">
+              <p class="eyebrow">
+                PrinceVicky Tech &middot; Web Development Company
+              </p>
+
+              <h1 class="hero-title">
+                Websites &amp; web apps engineered to
+                <span class="text-gradient">win trust and grow</span>
+                your business.
+              </h1>
+
+              <p class="hero-lead">
+                Led by Ezekiel Hephzibah Kolawole in Ogun State, Nigeria,
+                <strong>PrinceVicky Tech</strong> designs and builds fast,
+                mobile-first websites, school and ministry portals, and
+                e-commerce platforms that turn visitors into paying clients.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary btn-lg">
+                  <span>Get a Free Website Quote</span>
+                  <svg
+                    class="icon-sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </a>
+                <a href="#projects" class="btn btn-secondary btn-lg">
+                  See Live Projects
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Web Development Company Video Carousel -->
+            <div class="hero-carousel-wrap">
+              <div class="video-stage" id="heroVideoStage">
+                <img
+                  src="./assets/images/video_slide_engineering_1796675199001.jpg"
+                  alt="Web development team collaborating over dual monitors showing code and responsive interface layouts"
+                  loading="eager"
+                  decoding="sync"
+                  fetchpriority="high"
+                  class="video-slide-img active video-pan-active"
+                  data-slide="0"
+                />
+                <img
+                  src="./assets/images/video_slide_design_1796675198485.jpg"
+                  alt="Web developer workspace with laptop displaying a blue and white website next to paper wireframes"
+                  loading="eager"
+                  decoding="sync"
+                  fetchpriority="high"
+                  class="video-slide-img"
+                  data-slide="1"
+                />
+                <img
+                  src="./assets/images/video_slide_launch_1796675198282.jpg"
+                  alt="Web development agency team reviewing a live responsive website across desktop and tablet screens"
+                  loading="eager"
+                  decoding="sync"
+                  fetchpriority="high"
+                  class="video-slide-img"
+                  data-slide="2"
+                />
+
+                <div class="video-scrim"></div>
+
+                <!-- Play/Pause control -->
+                <div class="video-top-controls">
+                  <button
+                    type="button"
+                    id="carouselPlayBtn"
+                    class="video-icon-btn"
+                    aria-label="Pause video carousel"
+                  >
+                    <svg
+                      id="pauseIcon"
+                      class="icon-sm"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <rect x="6" y="4" width="4" height="16" />
+                      <rect x="14" y="4" width="4" height="16" />
+                    </svg>
+                    <svg
+                      id="playIcon"
+                      class="icon-sm hidden"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <polygon points="6 3 20 12 6 21 6 3" />
+                    </svg>
+                  </button>
+                </div>
+
+                <!-- Caption, Prev/Next, and Progress Track -->
+                <div class="video-overlay-bottom">
+                  <div class="video-caption-row">
+                    <div class="video-caption-copy">
+                      <p class="video-kicker" id="carouselKicker">
+                        Frontend &amp; Full-Stack Builds
+                      </p>
+                      <h2 class="video-heading" id="carouselTitle">
+                        Custom Web Applications &amp; Fast Portals
+                      </h2>
+                      <p class="video-desc" id="carouselDesc">
+                        Clean semantic markup, responsive architecture, and
+                        production-ready web platforms engineered for speed and
+                        reliability.
+                      </p>
+                    </div>
+
+                    <div class="video-nav-btns">
+                      <button
+                        type="button"
+                        id="carouselPrevBtn"
+                        class="video-icon-btn"
+                        aria-label="Previous slide"
+                      >
+                        <svg
+                          class="icon-sm"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                        >
+                          <polyline points="15 18 9 12 15 6" />
+                        </svg>
+                      </button>
+                      <button
+                        type="button"
+                        id="carouselNextBtn"
+                        class="video-icon-btn"
+                        aria-label="Next slide"
+                      >
+                        <svg
+                          class="icon-sm"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                        >
+                          <polyline points="9 18 15 12 9 6" />
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="video-progress-grid" id="carouselProgressGrid">
+                    <button
+                      type="button"
+                      class="progress-track-btn"
+                      data-index="0"
+                      aria-label="Show Web Engineering"
+                    >
+                      <span class="progress-track">
+                        <span class="progress-fill" data-progress="0"></span>
+                      </span>
+                    </button>
+                    <button
+                      type="button"
+                      class="progress-track-btn"
+                      data-index="1"
+                      aria-label="Show UI & Architecture"
+                    >
+                      <span class="progress-track">
+                        <span class="progress-fill" data-progress="1"></span>
+                      </span>
+                    </button>
+                    <button
+                      type="button"
+                      class="progress-track-btn"
+                      data-index="2"
+                      aria-label="Show Client Delivery"
+                    >
+                      <span class="progress-track">
+                        <span class="progress-fill" data-progress="2"></span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Clean Chapter Selector Strip (no reel numbering) -->
+              <div class="chapter-strip" id="carouselChapters">
+                <button
+                  type="button"
+                  class="chapter-btn active"
+                  data-index="0"
+                >
+                  <span class="chapter-name">Web Engineering</span>
+                  <span class="chapter-status">Playing</span>
+                </button>
+                <button type="button" class="chapter-btn" data-index="1">
+                  <span class="chapter-name">UI &amp; Architecture</span>
+                  <span class="chapter-status">View</span>
+                </button>
+                <button type="button" class="chapter-btn" data-index="2">
+                  <span class="chapter-name">Client Delivery</span>
+                  <span class="chapter-status">View</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Full-Width Metric Strip Below Hero Split -->
+          <div class="metrics-strip">
+            <div class="metric-cell">
+              <p class="metric-value">50+</p>
+              <p class="metric-label">Websites &amp; Apps Launched</p>
+              <p class="metric-detail">
+                Business sites, portals, and custom web platforms delivered since
+                2022.
+              </p>
+            </div>
+            <div class="metric-cell">
+              <p class="metric-value">30+</p>
+              <p class="metric-label">Organizations Online</p>
+              <p class="metric-detail">
+                Companies, schools, ministries, and founders across Nigeria and
+                abroad.
+              </p>
+            </div>
+            <div class="metric-cell">
+              <p class="metric-value">4+ Years</p>
+              <p class="metric-label">Web Engineering Practice</p>
+              <p class="metric-detail">
+                Building fast, accessible websites with HTML, CSS, JavaScript,
+                and React.
+              </p>
+            </div>
+            <div class="metric-cell">
+              <p class="metric-value">&lt; 1.2s</p>
+              <p class="metric-label">Target Page Speed</p>
+              <p class="metric-detail">
+                Lightweight bundles optimized for mobile connections and search
+                visibility.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PROJECTS ================= -->
+      <section id="projects" class="projects-section">
+        <div class="container">
+          <div class="section-header-row">
+            <div class="section-header-copy">
+              <p class="eyebrow">Projects</p>
+              <h2 class="section-title">
+                Published websites and web applications built for real users.
+              </h2>
+            </div>
+
+            <div
+              role="tablist"
+              aria-label="Filter web development projects"
+              class="filter-bar"
+              id="projectFilters"
+            >
+              <button
+                type="button"
+                role="tab"
+                aria-selected="true"
+                class="filter-tab active"
+                data-category="All"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                class="filter-tab"
+                data-category="Business Websites"
+              >
+                Business Websites
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                class="filter-tab"
+                data-category="Web Applications"
+              >
+                Web Applications
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                class="filter-tab"
+                data-category="Portals & CMS"
+              >
+                Portals &amp; CMS
+              </button>
+            </div>
+          </div>
+
+          <div class="projects-grid" id="projectsGrid"></div>
+        </div>
+      </section>
+
+      <!-- ================= WEB DEVELOPMENT SERVICES ================= -->
+      <section id="about" class="services-section">
+        <div class="container">
+          <div class="services-grid">
+            <div class="services-story">
+              <p class="eyebrow eyebrow-light">Web Development Services</p>
+              <h2 class="section-title title-light">
+                Dependable code and clear structure from discovery to launch.
+              </h2>
+              <div class="story-paragraphs">
+                <p>
+                  Founded by Ezekiel Hephzibah Kolawole in Idi Ayin, Ogun State,
+                  PrinceVicky Tech focuses on helping Nigerian businesses,
+                  schools, churches, and growing brands replace slow templates
+                  with fast, purpose-built websites.
+                </p>
+                <p>
+                  Holding a Bachelor of Theology and continuing advanced study
+                  in software engineering, I bring patience, clear
+                  communication, and reliable technical execution to every
+                  project—making sure your website looks sharp on every screen
+                  and converts visitors into inquiries.
+                </p>
+              </div>
+
+              <div class="toolkit-block">
+                <p class="eyebrow eyebrow-light">Web Engineering Stack</p>
+                <p class="toolkit-list">
+                  HTML5 &middot; CSS3 &middot; JavaScript &middot; TypeScript
+                  &middot; React &middot; Next.js &middot; Node.js &middot;
+                  Tailwind CSS
+                </p>
+              </div>
+            </div>
+
+            <div class="disciplines-card">
+              <div class="discipline-row">
+                <span class="discipline-num">01.</span>
+                <div>
+                  <h3 class="discipline-title">
+                    Custom Company &amp; Corporate Websites
+                  </h3>
+                  <p class="discipline-desc">
+                    High-converting websites engineered from scratch to present
+                    your services clearly, build instant trust, and capture
+                    qualified leads.
+                  </p>
+                  <p class="discipline-tools">
+                    React &middot; TypeScript &middot; Tailwind CSS &middot;
+                    Technical SEO
+                  </p>
+                </div>
+              </div>
+
+              <div class="discipline-row">
+                <span class="discipline-num">02.</span>
+                <div>
+                  <h3 class="discipline-title">
+                    Full-Stack Web Applications &amp; Portals
+                  </h3>
+                  <p class="discipline-desc">
+                    Interactive dashboards, student or member portals, booking
+                    workflows, and custom API integrations tailored to your
+                    operations.
+                  </p>
+                  <p class="discipline-tools">
+                    Node.js &middot; Express &middot; REST APIs &middot; Database
+                    Systems
+                  </p>
+                </div>
+              </div>
+
+              <div class="discipline-row">
+                <span class="discipline-num">03.</span>
+                <div>
+                  <h3 class="discipline-title">
+                    Online Booking &amp; Payment-Ready Platforms
+                  </h3>
+                  <p class="discipline-desc">
+                    Mobile-first service booking flows, educational platforms,
+                    and customer-ready digital experiences built for real users.
+                  </p>
+                  <p class="discipline-tools">
+                    Booking UX &middot; Paystack Integration &middot; Responsive
+                    Web
+                  </p>
+                </div>
+              </div>
+
+              <div class="discipline-row">
+                <span class="discipline-num">04.</span>
+                <div>
+                  <h3 class="discipline-title">
+                    Performance Tuning, Hosting &amp; Maintenance
+                  </h3>
+                  <p class="discipline-desc">
+                    Core Web Vitals optimization, custom domain and SSL
+                    configuration, Vercel cloud deployment, and ongoing feature
+                    updates.
+                  </p>
+                  <p class="discipline-tools">
+                    Vercel &middot; Git Workflows &middot; Speed Audits &middot;
+                    Analytics
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TESTIMONIAL ================= -->
+      <section id="testimonials" class="testimonial-section">
+        <div class="container testimonial-container">
+          <div class="testimonial-header">
+            <div>
+              <p class="eyebrow">Testimonial</p>
+              <h2 class="section-title">
+                Trusted by businesses, schools, and ministries.
+              </h2>
+            </div>
+
+            <div class="testimonial-arrows">
+              <button
+                type="button"
+                id="prevTestimonialBtn"
+                class="square-icon-btn"
+                aria-label="Previous testimonial"
+              >
+                <svg
+                  class="icon-sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polyline points="15 18 9 12 15 6" />
+                </svg>
+              </button>
+              <button
+                type="button"
+                id="nextTestimonialBtn"
+                class="square-icon-btn"
+                aria-label="Next testimonial"
+              >
+                <svg
+                  class="icon-sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <svg
+              class="quote-mark"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"
+              />
+              <path
+                d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"
+              />
+            </svg>
+
+            <blockquote class="testimonial-quote" id="testimonialQuote"></blockquote>
+
+            <div class="testimonial-footer">
+              <div>
+                <p class="testimonial-author-name" id="testimonialName"></p>
+                <p class="testimonial-author-role" id="testimonialRole"></p>
+              </div>
+
+              <div class="testimonial-meta-right">
+                <span class="testimonial-project" id="testimonialProject"></span>
+                <div class="testimonial-dots" id="testimonialDots"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONVERSION CTA BAND ================= -->
+      <section class="cta-band">
+        <div class="container cta-band-inner">
+          <div class="cta-band-copy">
+            <h2>
+              Need a company website, web application, or portal built right?
+            </h2>
+            <p>
+              Send your project brief today and get a clear roadmap, timeline,
+              and transparent pricing within 24 hours.
+            </p>
+          </div>
+          <a href="#contact" class="btn btn-white btn-lg">
+            <span>Request Your Free Quote</span>
+            <svg
+              class="icon-sm"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- ================= STUDIO JOURNAL ================= -->
+      <section id="blog" class="journal-section">
+        <div class="container">
+          <div class="section-header-copy">
+            <p class="eyebrow">Studio Journal</p>
+            <h2 class="section-title">
+              Notes on design craft and web development.
+            </h2>
+          </div>
+
+          <div class="journal-grid" id="journalGrid"></div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT & INQUIRY ================= -->
+      <section id="contact" class="contact-section">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-info-col">
+              <p class="eyebrow">Start Your Website</p>
+              <h2 class="section-title">
+                Ready to launch a fast, credible website?
+              </h2>
+              <p class="contact-lead">
+                Tell us what your business or organization needs. We respond to
+                every inquiry within 24 hours with a clear timeline and project
+                estimate.
+              </p>
+
+              <div class="contact-channels">
+                <div class="channel-row">
+                  <span class="channel-icon">
+                    <svg
+                      class="icon-sm"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <rect x="2" y="4" width="20" height="16" rx="2" />
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="channel-label">Direct Email</span>
+                    <a
+                      href="mailto:princevicky.official@gmail.com"
+                      class="channel-value channel-link"
+                    >
+                      princevicky.official@gmail.com
+                    </a>
+                  </div>
+                </div>
+
+                <div class="channel-row">
+                  <span class="channel-icon">
+                    <svg
+                      class="icon-sm"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                      />
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="channel-label">Phone &amp; WhatsApp</span>
+                    <p class="channel-value mono-num">+234 812 7486 877</p>
+                    <p class="channel-value mono-num">+234 906 0133 921</p>
+                  </div>
+                </div>
+
+                <div class="channel-row">
+                  <span class="channel-icon">
+                    <svg
+                      class="icon-sm"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"
+                      />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="channel-label">Office Location</span>
+                    <p class="channel-value">
+                      Idi Ayin, Ogun State, Nigeria
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cv-links">
+                <a
+                  href="./Ezekiel_Kolawole_CV.pdf"
+                  download
+                  class="cv-btn cv-btn-primary"
+                >
+                  <svg
+                    class="icon-xs"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                  </svg>
+                  Download CV (PDF)
+                </a>
+                <a
+                  href="./Ezekiel_Kolawole_CV.docx"
+                  download
+                  class="cv-btn cv-btn-secondary"
+                >
+                  <svg
+                    class="icon-xs"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                  </svg>
+                  Download CV (DOCX)
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-form-col">
+              <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-two-col">
+                  <div class="form-field">
+                    <label for="contactName">Full Name</label>
+                    <input
+                      id="contactName"
+                      name="name"
+                      type="text"
+                      placeholder="Your full name"
+                    />
+                    <p class="field-error hidden" id="nameError"></p>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="contactEmail">Email Address</label>
+                    <input
+                      id="contactEmail"
+                      name="email"
+                      type="email"
+                      placeholder="you@company.com"
+                    />
+                    <p class="field-error hidden" id="emailError"></p>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="contactSubject">Website Type</label>
+                  <input
+                    id="contactSubject"
+                    name="subject"
+                    type="text"
+                    placeholder="Business website, web application, e-commerce store, school portal..."
+                  />
+                </div>
+
+                <div class="form-field">
+                  <label for="contactMessage">Project Brief</label>
+                  <textarea
+                    id="contactMessage"
+                    name="message"
+                    rows="5"
+                    placeholder="Tell us about your business goals, required pages or features, and ideal launch timeline..."
+                  ></textarea>
+                  <p class="field-error hidden" id="messageError"></p>
+                </div>
+
+                <div class="form-submit-row">
+                  <button
+                    type="submit"
+                    id="submitBtn"
+                    class="btn btn-primary btn-lg"
+                  >
+                    <svg
+                      class="icon-sm"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <line x1="22" y1="2" x2="11" y2="13" />
+                      <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                    </svg>
+                    <span id="submitBtnText">Send Inquiry</span>
+                  </button>
+
+                  <a
+                    href="mailto:princevicky.official@gmail.com"
+                    class="direct-email-link"
+                  >
+                    Or email princevicky.official@gmail.com directly
+                  </a>
+                </div>
+
+                <div
+                  id="formFeedback"
+                  role="status"
+                  class="form-feedback hidden"
+                ></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= QUIET FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <a
+            href="#home"
+            aria-label="PrinceVicky Tech back to top"
+            class="brand-link"
+          >
+            <span class="brand-logo-wrap brand-logo-footer">
+              <img
+                src="./assets/aistudio/PRINCE_VICKKY_TECH_0f7cd40e.png"
+                alt="PrinceVicky Tech official logo"
+                class="brand-logo-img brand-logo-img-footer"
+              />
+            </span>
+          </a>
+          <p class="footer-tagline">
+            Web Development Company &middot; Idi Ayin, Ogun State, Nigeria
+          </p>
+        </div>
+
+        <nav aria-label="Footer navigation" class="footer-nav">
+          <a href="#home">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#about">Services</a>
+          <a href="#blog">Journal</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <p class="footer-copy">
+          &copy; <span id="copyrightYear"></span> PrinceVicky Tech. All rights
+          reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- ================= PROJECT PREVIEW MODAL ================= -->
+    <div
+      id="projectModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="projectModalTitle"
+      class="modal-overlay hidden"
+    >
+      <div class="modal-box modal-box-lg">
+        <button
+          type="button"
+          id="projectModalClose"
+          class="square-icon-btn modal-close-btn"
+          aria-label="Close project details"
+        >
+          <svg
+            class="icon-sm"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+        <div id="projectModalBody"></div>
+      </div>
+    </div>
+
+    <!-- ================= JOURNAL ARTICLE MODAL ================= -->
+    <div
+      id="articleModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="articleModalTitle"
+      class="modal-overlay hidden"
+    >
+      <div class="modal-box">
+        <button
+          type="button"
+          id="articleModalClose"
+          class="square-icon-btn modal-close-btn"
+          aria-label="Close article"
+        >
+          <svg
+            class="icon-sm"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+        <div id="articleModalBody"></div>
+      </div>
+    </div>
+
+    <script src="./script.js" defer></script>
   </body>
 </html>
