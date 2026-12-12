@@ -941,4 +941,110 @@
       }
     });
   }
+
+  /* ---------------- Falling Snowflakes Animation ---------------- */
+  const snowCanvas = document.getElementById('snowCanvas');
+  const reducedMotionQuery = window.matchMedia(
+    '(prefers-reduced-motion: reduce)',
+  );
+
+  if (snowCanvas && !reducedMotionQuery.matches) {
+    const ctx = snowCanvas.getContext('2d');
+    if (ctx) {
+      let width = 0;
+      let height = 0;
+      let flakes = [];
+
+      function createFlake(startTop) {
+        return {
+          x: Math.random() * width,
+          y: startTop ? -18 - Math.random() * 50 : Math.random() * height,
+          r: 3.6 + Math.random() * 4.4,
+          speedY: 0.55 + Math.random() * 1.0,
+          drift: (Math.random() - 0.5) * 0.4,
+          swayPhase: Math.random() * Math.PI * 2,
+          swaySpeed: 0.008 + Math.random() * 0.015,
+          rot: Math.random() * Math.PI,
+          rotSpeed: (Math.random() - 0.5) * 0.014,
+          alpha: 0.52 + Math.random() * 0.38,
+        };
+      }
+
+      function setupSnow() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        snowCanvas.width = Math.floor(width * dpr);
+        snowCanvas.height = Math.floor(height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const targetCount = width < 640 ? 28 : width < 1024 ? 40 : 52;
+        flakes = [];
+        for (let i = 0; i < targetCount; i += 1) {
+          flakes.push(createFlake(false));
+        }
+      }
+
+      function drawSnowflakeCrystal(x, y, radius, rotation, alpha) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.rotate(rotation);
+
+        // Soft outer halo so flakes stand out against dark blue backgrounds
+        ctx.beginPath();
+        ctx.arc(0, 0, radius * 0.95, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(219, 234, 254, ' + alpha * 0.32 + ')';
+        ctx.fill();
+
+        // Crisp 6-point icy-blue snowflake arms visible on both white and navy surfaces
+        ctx.strokeStyle = 'rgba(96, 165, 250, ' + Math.min(0.92, alpha + 0.1) + ')';
+        ctx.lineWidth = Math.max(1.1, radius * 0.18);
+        ctx.lineCap = 'round';
+
+        for (let arm = 0; arm < 3; arm += 1) {
+          const angle = (arm * Math.PI) / 3;
+          const cos = Math.cos(angle);
+          const sin = Math.sin(angle);
+          ctx.beginPath();
+          ctx.moveTo(-cos * radius, -sin * radius);
+          ctx.lineTo(cos * radius, sin * radius);
+          ctx.stroke();
+        }
+
+        // Bright white center glint
+        ctx.beginPath();
+        ctx.arc(0, 0, Math.max(1.4, radius * 0.34), 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(255, 255, 255, ' + Math.min(1, alpha + 0.18) + ')';
+        ctx.fill();
+
+        ctx.restore();
+      }
+
+      function drawSnow() {
+        ctx.clearRect(0, 0, width, height);
+        for (let i = 0; i < flakes.length; i += 1) {
+          const f = flakes[i];
+          f.swayPhase += f.swaySpeed;
+          f.rot += f.rotSpeed;
+          f.y += f.speedY;
+          f.x += f.drift + Math.sin(f.swayPhase) * 0.42;
+
+          if (f.y > height + 16) {
+            flakes[i] = createFlake(true);
+          } else if (f.x < -16) {
+            f.x = width + 12;
+          } else if (f.x > width + 16) {
+            f.x = -12;
+          }
+
+          drawSnowflakeCrystal(f.x, f.y, f.r, f.rot, f.alpha);
+        }
+        window.requestAnimationFrame(drawSnow);
+      }
+
+      setupSnow();
+      window.addEventListener('resize', setupSnow, { passive: true });
+      window.requestAnimationFrame(drawSnow);
+    }
+  }
 })();
