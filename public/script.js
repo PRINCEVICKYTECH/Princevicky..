@@ -530,7 +530,11 @@
       .join('');
 
     wireIframeScaling(projectsGrid);
+    bindProjectModalButtons();
+  }
 
+  function bindProjectModalButtons() {
+    if (!projectsGrid) return;
     projectsGrid
       .querySelectorAll('.inspect-project-btn')
       .forEach(function (btn) {
@@ -631,7 +635,12 @@
     });
   });
 
-  renderProjects('All');
+  if (projectsGrid && projectsGrid.children.length > 0) {
+    wireIframeScaling(projectsGrid);
+    bindProjectModalButtons();
+  } else {
+    renderProjects('All');
+  }
 
   /* ---------------- Testimonial Slider ---------------- */
   let testimonialIdx = 0;
@@ -700,7 +709,7 @@
   const articleModalBody = document.getElementById('articleModalBody');
   const articleModalClose = document.getElementById('articleModalClose');
 
-  if (journalGrid) {
+  if (journalGrid && journalGrid.children.length === 0) {
     journalGrid.innerHTML = ARTICLES.map(function (article, idx) {
       return `
         <article class="journal-card">
@@ -718,33 +727,20 @@
               <span aria-hidden="true">&middot;</span>
               <span>${escapeHtml(article.readTime)}</span>
             </div>
-            <button
-              type="button"
-              class="text-action-btn read-article-btn"
-              data-article-id="${escapeHtml(article.id)}"
+            <a
+              href="./journal/${escapeHtml(article.id)}.html"
+              class="text-action-link"
             >
               Read Essay
               <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <line x1="5" y1="12" x2="19" y2="12" />
                 <polyline points="12 5 19 12 12 19" />
               </svg>
-            </button>
+            </a>
           </div>
         </article>
       `;
     }).join('');
-
-    journalGrid
-      .querySelectorAll('.read-article-btn')
-      .forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          const id = btn.getAttribute('data-article-id');
-          const article = ARTICLES.find(function (a) {
-            return a.id === id;
-          });
-          if (article) openArticleModal(article);
-        });
-      });
   }
 
   function openArticleModal(article) {
@@ -844,9 +840,30 @@
     });
   });
 
+  const contactHoney = document.getElementById('contactHoney');
+  const formLoadedAt = Date.now();
+  let lastSubmitAt = 0;
+
   if (contactForm) {
     contactForm.addEventListener('submit', async function (e) {
       e.preventDefault();
+
+      // Spam check: honeypot + minimum human interaction window + cooldown
+      if (contactHoney && contactHoney.value.trim() !== '') {
+        contactForm.reset();
+        return;
+      }
+      if (Date.now() - formLoadedAt < 1500) {
+        return;
+      }
+      if (Date.now() - lastSubmitAt < 8000) {
+        if (formFeedback) {
+          formFeedback.className = 'form-feedback info';
+          formFeedback.textContent =
+            'Please wait a few seconds before sending another inquiry.';
+        }
+        return;
+      }
 
       const nameVal = contactName ? contactName.value.trim() : '';
       const emailVal = contactEmail ? contactEmail.value.trim() : '';
@@ -890,6 +907,7 @@
       if (submitBtn) submitBtn.disabled = true;
       if (submitBtnText) submitBtnText.textContent = 'Sending Inquiry...';
       if (formFeedback) formFeedback.classList.add('hidden');
+      lastSubmitAt = Date.now();
 
       try {
         const res = await fetch('https://formsubmit.co/ajax/' + TARGET_EMAIL, {
@@ -901,6 +919,7 @@
           body: JSON.stringify({
             name: nameVal,
             email: emailVal,
+            _honey: '',
             _replyto: emailVal,
             _subject:
               subjectVal ||
@@ -942,13 +961,37 @@
     });
   }
 
+  /* ---------------- Festive Promo Expiry & Marquee Clone ---------------- */
+  const promoExpiresAt = new Date('2027-01-05T23:59:59Z').getTime();
+  const isPromoActive = Date.now() <= promoExpiresAt;
+  const flashBeltEl = document.getElementById('flashSaleBelt');
+  const flashPosterEl = document.getElementById('flashPosterSection');
+  const santaCornerEl = document.getElementById('santaCorner');
+
+  if (!isPromoActive) {
+    if (flashBeltEl) flashBeltEl.classList.add('hidden');
+    if (flashPosterEl) flashPosterEl.classList.add('hidden');
+    if (santaCornerEl) santaCornerEl.classList.add('hidden');
+  } else {
+    const beltTrack = document.getElementById('flashBeltTrack');
+    const firstGroup = beltTrack ? beltTrack.querySelector('.flash-belt-group') : null;
+    if (beltTrack && firstGroup) {
+      const clone = firstGroup.cloneNode(true);
+      clone.setAttribute('aria-hidden', 'true');
+      clone.querySelectorAll('a').forEach(function (link) {
+        link.setAttribute('tabindex', '-1');
+      });
+      beltTrack.appendChild(clone);
+    }
+  }
+
   /* ---------------- Falling Snowflakes Animation ---------------- */
   const snowCanvas = document.getElementById('snowCanvas');
   const reducedMotionQuery = window.matchMedia(
     '(prefers-reduced-motion: reduce)',
   );
 
-  if (snowCanvas && !reducedMotionQuery.matches) {
+  if (snowCanvas && isPromoActive && !reducedMotionQuery.matches) {
     const ctx = snowCanvas.getContext('2d');
     if (ctx) {
       let width = 0;

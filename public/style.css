@@ -2052,6 +2052,89 @@ img {
   text-align: center;
 }
 
+.sr-only-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* ---------- Dedicated Subpages (Services, Journal, Privacy) ---------- */
+.subpage-hero {
+  background: linear-gradient(180deg, #ffffff 0%, #f4f8ff 100%);
+  padding: 120px 0 64px;
+  text-align: center;
+}
+
+.subpage-title {
+  margin: 14px auto 0;
+  max-width: 780px;
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--navy-900);
+}
+
+.subpage-lead {
+  margin: 20px auto 0;
+  max-width: 660px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--text-body);
+}
+
+.subpage-article {
+  background: #ffffff;
+  padding: 120px 0 80px;
+}
+
+.subpage-article-inner {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.article-meta-line {
+  margin-top: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.article-prose {
+  margin-top: 32px;
+  padding-top: 32px;
+  border-top: 1px solid #e6eefa;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--text-body);
+  text-align: center;
+}
+
+.article-prose h2 {
+  margin-top: 12px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--navy-900);
+}
+
+.subpage-back-row {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.site-footer {
+  padding-bottom: 132px;
+}
+
 /* ---------- Full-Screen Snowflakes Overlay ---------- */
 .snow-canvas {
   position: fixed;
@@ -2250,6 +2333,10 @@ img {
   .santa-card {
     width: 176px;
     height: 176px;
+  }
+
+  .site-footer {
+    padding-bottom: 72px;
   }
 }
 

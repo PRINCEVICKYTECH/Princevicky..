@@ -27,7 +27,7 @@
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="PrinceVicky Tech official logo — Web Development Studio"
+      content="PrinceVicky Tech — Custom Websites, Web Applications & Digital Portals in Nigeria"
     />
 
     <!-- Twitter / X Social Card -->
@@ -40,29 +40,48 @@
     <meta name="twitter:image" content="./og-share.jpg" />
     <meta
       name="twitter:image:alt"
-      content="PrinceVicky Tech official logo — Web Development Studio"
+      content="PrinceVicky Tech — Custom Websites, Web Applications & Digital Portals in Nigeria"
     />
 
-    <!-- Structured Data -->
+    <!-- Structured Data (Organization, LocalBusiness & WebSite) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "PrinceVicky Tech",
-        "logo": "./apple-touch-icon.png",
-        "image": "./og-share.jpg",
-        "email": "princevicky.official@gmail.com",
-        "description": "PrinceVicky Tech is a web development company building fast, responsive websites, web applications, and digital platforms for businesses and organizations.",
-        "founder": {
-          "@type": "Person",
-          "name": "Ezekiel Hephzibah Kolawole"
-        },
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Idi Ayin",
-          "addressRegion": "Ogun State",
-          "addressCountry": "NG"
-        }
+        "@graph": [
+          {
+            "@type": ["Organization", "ProfessionalService", "LocalBusiness"],
+            "@id": "./#organization",
+            "name": "PrinceVicky Tech",
+            "logo": "./apple-touch-icon.png",
+            "image": "./og-share.jpg",
+            "email": "princevicky.official@gmail.com",
+            "telephone": "+2349060133921",
+            "priceRange": "$$",
+            "description": "PrinceVicky Tech is a web development company building fast, responsive websites, web applications, school and ministry portals, and digital platforms for businesses and organizations in Nigeria.",
+            "founder": {
+              "@type": "Person",
+              "name": "Ezekiel Hephzibah Kolawole"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Idi Ayin",
+              "addressRegion": "Ogun State",
+              "addressCountry": "NG"
+            },
+            "areaServed": {
+              "@type": "Country",
+              "name": "Nigeria"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "./#website",
+            "name": "PrinceVicky Tech",
+            "publisher": {
+              "@id": "./#organization"
+            }
+          }
+        ]
       }
     </script>
 
@@ -127,7 +146,7 @@
         <nav aria-label="Primary navigation" class="desktop-nav">
           <a href="#home" class="nav-link">Home</a>
           <a href="#projects" class="nav-link">Projects</a>
-          <a href="#about" class="nav-link">Services</a>
+          <a href="#services" class="nav-link">Services</a>
           <a href="#blog" class="nav-link">Journal</a>
           <a href="#contact" class="nav-link">Contact</a>
         </nav>
@@ -180,7 +199,7 @@
         <nav aria-label="Mobile navigation" class="mobile-nav">
           <a href="#home" class="mobile-nav-link">Home</a>
           <a href="#projects" class="mobile-nav-link">Projects</a>
-          <a href="#about" class="mobile-nav-link">Services</a>
+          <a href="#services" class="mobile-nav-link">Services</a>
           <a href="#blog" class="mobile-nav-link">Journal</a>
           <a href="#contact" class="mobile-nav-link">Contact</a>
           <a href="#contact" class="btn btn-primary mobile-cta">
@@ -477,54 +496,282 @@
             </div>
           </div>
 
-          <div class="projects-grid" id="projectsGrid"></div>
+          <div class="projects-grid" id="projectsGrid">
+            <article class="project-card">
+              <div class="project-media">
+                <div class="live-preview-shell">
+                  <div class="browser-bar">
+                    <div class="browser-dots"><span></span><span></span><span></span></div>
+                    <span class="browser-host">emberoak-xi.vercel.app</span>
+                    <span class="browser-live-label">Live</span>
+                  </div>
+                  <div class="iframe-viewport">
+                    <div class="iframe-fallback">
+                      <span class="iframe-fallback-title">Ember &amp; Oak Hair Studio</span>
+                      <span class="iframe-fallback-sub">Loading live preview...</span>
+                    </div>
+                    <iframe
+                      src="https://emberoak-xi.vercel.app/"
+                      title="Ember & Oak Hair Studio live website preview"
+                      loading="eager"
+                      class="scaled-iframe non-interactive"
+                    ></iframe>
+                  </div>
+                </div>
+              </div>
+              <div class="project-body">
+                <div>
+                  <div class="meta-line">
+                    <span class="meta-accent">Business Websites</span>
+                    <span aria-hidden="true">&middot;</span>
+                    <span class="mono-num">2026</span>
+                  </div>
+                  <h3 class="project-title">Ember &amp; Oak Hair Studio</h3>
+                  <p class="project-summary">
+                    A sleek, editorial hair studio website showcasing cuts, colour, and treatments from three stylists with seamless online appointment booking.
+                  </p>
+                </div>
+                <div class="project-footer">
+                  <a
+                    href="https://emberoak-xi.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-action-link"
+                  >
+                    Visit Live Site
+                    <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                      <polyline points="15 3 21 3 21 9" />
+                      <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                  </a>
+                  <button
+                    type="button"
+                    class="text-action-btn inspect-project-btn"
+                    data-project-id="ember-and-oak"
+                  >
+                    Preview
+                    <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <line x1="7" y1="17" x2="17" y2="7" />
+                      <polyline points="7 7 17 7 17 17" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-media">
+                <div class="live-preview-shell">
+                  <div class="browser-bar">
+                    <div class="browser-dots"><span></span><span></span><span></span></div>
+                    <span class="browser-host">acelearn-liard.vercel.app</span>
+                    <span class="browser-live-label">Live</span>
+                  </div>
+                  <div class="iframe-viewport">
+                    <div class="iframe-fallback">
+                      <span class="iframe-fallback-title">ACE LEARN — Nigerian Secondary Study Companion</span>
+                      <span class="iframe-fallback-sub">Loading live preview...</span>
+                    </div>
+                    <iframe
+                      src="https://acelearn-liard.vercel.app/"
+                      title="ACE LEARN — Nigerian Secondary Study Companion live website preview"
+                      loading="eager"
+                      class="scaled-iframe non-interactive"
+                    ></iframe>
+                  </div>
+                </div>
+              </div>
+              <div class="project-body">
+                <div>
+                  <div class="meta-line">
+                    <span class="meta-accent">Web Applications</span>
+                    <span aria-hidden="true">&middot;</span>
+                    <span class="mono-num">2026</span>
+                  </div>
+                  <h3 class="project-title">ACE LEARN — Nigerian Secondary Study Companion</h3>
+                  <p class="project-summary">
+                    An educational web platform for Nigerian secondary school students providing NERDC-aligned study notes across JSS1–SS3 subjects alongside WAEC, NECO, and BECE practice.
+                  </p>
+                </div>
+                <div class="project-footer">
+                  <a
+                    href="https://acelearn-liard.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-action-link"
+                  >
+                    Visit Live Site
+                    <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                      <polyline points="15 3 21 3 21 9" />
+                      <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                  </a>
+                  <button
+                    type="button"
+                    class="text-action-btn inspect-project-btn"
+                    data-project-id="ace-learn"
+                  >
+                    Preview
+                    <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <line x1="7" y1="17" x2="17" y2="7" />
+                      <polyline points="7 7 17 7 17 17" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-media">
+                <img
+                  src="./assets/images/project_university_web_1796675198896.jpg"
+                  alt="Laptop displaying a blue and white university academic portal website"
+                  loading="eager"
+                  decoding="sync"
+                  referrerpolicy="no-referrer"
+                  class="project-media-img"
+                />
+              </div>
+              <div class="project-body">
+                <div>
+                  <div class="meta-line">
+                    <span class="meta-accent">Portals &amp; CMS</span>
+                    <span aria-hidden="true">&middot;</span>
+                    <span class="mono-num">2025</span>
+                  </div>
+                  <h3 class="project-title">University Academic &amp; Admissions Portal</h3>
+                  <p class="project-summary">
+                    A structured web portal built to streamline admissions requirements, course directories, and student announcements across desktop and mobile.
+                  </p>
+                </div>
+                <div class="project-footer">
+                  <span class="project-deliverables">Information Architecture · Responsive Frontend · Portal UI</span>
+                  <button
+                    type="button"
+                    class="text-action-btn inspect-project-btn"
+                    data-project-id="university-portal"
+                  >
+                    Preview
+                    <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <line x1="7" y1="17" x2="17" y2="7" />
+                      <polyline points="7 7 17 7 17 17" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-media">
+                <img
+                  src="./assets/images/video_slide_launch_1796675198282.jpg"
+                  alt="Web development team inspecting a live corporate website across desktop and tablet screens"
+                  loading="eager"
+                  decoding="sync"
+                  referrerpolicy="no-referrer"
+                  class="project-media-img"
+                />
+              </div>
+              <div class="project-body">
+                <div>
+                  <div class="meta-line">
+                    <span class="meta-accent">Business Websites</span>
+                    <span aria-hidden="true">&middot;</span>
+                    <span class="mono-num">2026</span>
+                  </div>
+                  <h3 class="project-title">Corporate Web Engineering Showcase Platform</h3>
+                  <p class="project-summary">
+                    A conversion-focused company website with interactive service walkthroughs, fast-loading media, and direct consultation scheduling.
+                  </p>
+                </div>
+                <div class="project-footer">
+                  <span class="project-deliverables">Custom React Build · Lead Capture Funnel · SEO Markup</span>
+                  <button
+                    type="button"
+                    class="text-action-btn inspect-project-btn"
+                    data-project-id="agency-saas-web"
+                  >
+                    Preview
+                    <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <line x1="7" y1="17" x2="17" y2="7" />
+                      <polyline points="7 7 17 7 17 17" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-media">
+                <img
+                  src="./assets/images/video_slide_design_1796675198485.jpg"
+                  alt="Laptop showing a crisp blue and white web interface beside paper wireframes"
+                  loading="eager"
+                  decoding="sync"
+                  referrerpolicy="no-referrer"
+                  class="project-media-img"
+                />
+              </div>
+              <div class="project-body">
+                <div>
+                  <div class="meta-line">
+                    <span class="meta-accent">Web Applications</span>
+                    <span aria-hidden="true">&middot;</span>
+                    <span class="mono-num">2025</span>
+                  </div>
+                  <h3 class="project-title">Interactive Wireframe &amp; Component System</h3>
+                  <p class="project-summary">
+                    A unified blue-and-white component library enabling rapid delivery of consistent web pages, forms, and responsive navigation layouts.
+                  </p>
+                </div>
+                <div class="project-footer">
+                  <span class="project-deliverables">Design System · Modular Components · Documentation</span>
+                  <button
+                    type="button"
+                    class="text-action-btn inspect-project-btn"
+                    data-project-id="studio-system-ui"
+                  >
+                    Preview
+                    <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <line x1="7" y1="17" x2="17" y2="7" />
+                      <polyline points="7 7 17 7 17 17" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
       <!-- ================= MOVING FESTIVE FLASH SALE BELT ================= -->
       <div
         class="flash-sale-belt"
+        id="flashSaleBelt"
         role="region"
         aria-label="25 percent festive flash sale on all web development services"
       >
         <div class="flash-belt-viewport">
-          <div class="flash-belt-track">
+          <div class="flash-belt-track" id="flashBeltTrack">
             <div class="flash-belt-group">
               <span class="flash-belt-tag">Festive Flash Sale</span>
               <span class="flash-belt-item">25% OFF All Web Development Services</span>
               <span class="flash-belt-sep" aria-hidden="true">&bull;</span>
+              <span class="flash-belt-item">Valid Through Jan 5, 2027</span>
+              <span class="flash-belt-sep" aria-hidden="true">&bull;</span>
               <span class="flash-belt-item">Custom Websites, Web Apps &amp; Portals</span>
               <span class="flash-belt-sep" aria-hidden="true">&bull;</span>
-              <span class="flash-belt-item">Limited December Booking Slots</span>
-              <span class="flash-belt-sep" aria-hidden="true">&bull;</span>
               <a
-                href="https://wa.me/2349060133921?text=Hi%2C%20PRINCEVICKY%20Tech%2C%20I%20will%20like%20to%20use%20the%2025%25%20flash%20sale%20opportunity"
+                href="https://wa.me/2349060133921?text=Hi%2C%20PrinceVicky%20Tech%2C%20I%20will%20like%20to%20use%20the%2025%25%20flash%20sale%20opportunity"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="flash-belt-link"
               >
-                Claim 25% Off Now &rarr;
+                Claim 25% Off on WhatsApp &rarr;
               </a>
               <span class="flash-belt-sep" aria-hidden="true">&bull;</span>
-            </div>
-            <div class="flash-belt-group" aria-hidden="true">
-              <span class="flash-belt-tag">Festive Flash Sale</span>
-              <span class="flash-belt-item">25% OFF All Web Development Services</span>
-              <span class="flash-belt-sep">&bull;</span>
-              <span class="flash-belt-item">Custom Websites, Web Apps &amp; Portals</span>
-              <span class="flash-belt-sep">&bull;</span>
-              <span class="flash-belt-item">Limited December Booking Slots</span>
-              <span class="flash-belt-sep">&bull;</span>
-              <a
-                href="https://wa.me/2349060133921?text=Hi%2C%20PRINCEVICKY%20Tech%2C%20I%20will%20like%20to%20use%20the%2025%25%20flash%20sale%20opportunity"
-                target="_blank"
-                rel="noopener noreferrer"
-                tabindex="-1"
-                class="flash-belt-link"
-              >
-                Claim 25% Off Now &rarr;
-              </a>
-              <span class="flash-belt-sep">&bull;</span>
             </div>
           </div>
         </div>
@@ -533,13 +780,14 @@
       <!-- ================= 25% FESTIVE FLASH SALE POSTER ================= -->
       <section
         class="flash-poster-section"
+        id="flashPosterSection"
         aria-labelledby="flashPosterTitle"
       >
         <div class="container">
           <div class="flash-poster-card">
             <div class="flash-poster-banner">
               <p class="eyebrow eyebrow-light">
-                Season&apos;s Special &middot; Limited Festive Offer
+                Season&apos;s Special &middot; Valid Through Jan 5, 2027
               </p>
               <div class="flash-poster-offer-row">
                 <span class="flash-poster-percent">25% OFF</span>
@@ -552,23 +800,23 @@
                 Launch a Fast, Credible Website Before the New Year &mdash; Save 25% on Every Build.
               </h2>
               <p class="flash-poster-lead">
-                Book your website, web application, school or ministry portal, or
-                speed upgrade with PrinceVicky Tech during this festive window
-                and get a flat <strong>25% discount</strong> across design,
-                engineering, and deployment.
+                Start your website, web application, school or ministry portal,
+                or speed upgrade with PrinceVicky Tech before January 5, 2027,
+                and claim a flat <strong>25% festive discount</strong> across
+                design, engineering, and deployment.
               </p>
 
               <div class="flash-poster-perks">
                 <div class="flash-perk-item">
-                  <p class="flash-perk-value">25% Savings</p>
+                  <p class="flash-perk-value">25% Invoice Credit</p>
                   <p class="flash-perk-label">
-                    Applied automatically to every new project started this season.
+                    Claim via WhatsApp or quote request — deducted directly from your project invoice.
                   </p>
                 </div>
                 <div class="flash-perk-item">
-                  <p class="flash-perk-value">24-Hr Quote</p>
+                  <p class="flash-perk-value">Valid Jan 5, 2027</p>
                   <p class="flash-perk-label">
-                    Receive a clear roadmap, timeline, and discounted estimate fast.
+                    Lock in your 25% festive slot anytime on or before January 5, 2027.
                   </p>
                 </div>
                 <div class="flash-perk-item">
@@ -581,7 +829,7 @@
 
               <div class="flash-poster-actions">
                 <a
-                  href="https://wa.me/2349060133921?text=Hi%2C%20PRINCEVICKY%20Tech%2C%20I%20will%20like%20to%20use%20the%2025%25%20flash%20sale%20opportunity"
+                  href="https://wa.me/2349060133921?text=Hi%2C%20PrinceVicky%20Tech%2C%20I%20will%20like%20to%20use%20the%2025%25%20flash%20sale%20opportunity"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="btn btn-primary btn-lg promo-cta-btn"
@@ -600,13 +848,13 @@
                     <polyline points="12 5 19 12 12 19" />
                   </svg>
                 </a>
-                <a href="#about" class="btn btn-secondary btn-lg">
+                <a href="./services.html" class="btn btn-secondary btn-lg">
                   Explore Qualifying Services
                 </a>
               </div>
 
               <p class="flash-poster-footnote">
-                Opens WhatsApp directly with your 25% festive flash sale request pre-filled
+                Offer valid through Jan 5, 2027 &middot; Opens WhatsApp with your 25% flash sale message pre-filled
               </p>
             </div>
           </div>
@@ -614,7 +862,7 @@
       </section>
 
       <!-- ================= WEB DEVELOPMENT SERVICES ================= -->
-      <section id="about" class="services-section">
+      <section id="services" class="services-section">
         <div class="container">
           <div class="services-grid">
             <div class="services-story">
@@ -789,17 +1037,24 @@
               />
             </svg>
 
-            <blockquote class="testimonial-quote" id="testimonialQuote"></blockquote>
+            <blockquote class="testimonial-quote" id="testimonialQuote">
+              &ldquo;The new website PrinceVicky Tech built gave our company immediate credibility with corporate buyers. Pages load quickly on mobile and inquiries started coming in the very first week.&rdquo;
+            </blockquote>
 
             <div class="testimonial-footer">
               <div>
-                <p class="testimonial-author-name" id="testimonialName"></p>
-                <p class="testimonial-author-role" id="testimonialRole"></p>
+                <p class="testimonial-author-name" id="testimonialName">Tunde Bakare</p>
+                <p class="testimonial-author-role" id="testimonialRole">Founder &middot; Bakare Ventures</p>
               </div>
 
               <div class="testimonial-meta-right">
-                <span class="testimonial-project" id="testimonialProject"></span>
-                <div class="testimonial-dots" id="testimonialDots"></div>
+                <span class="testimonial-project" id="testimonialProject">Corporate Website &amp; Lead Funnel</span>
+                <div class="testimonial-dots" id="testimonialDots">
+                  <button type="button" class="testimonial-dot active" data-t-index="0" aria-label="View testimonial from Tunde Bakare"></button>
+                  <button type="button" class="testimonial-dot" data-t-index="1" aria-label="View testimonial from Mrs. Folake Ogundele"></button>
+                  <button type="button" class="testimonial-dot" data-t-index="2" aria-label="View testimonial from Pastor Emmanuel Adebayo"></button>
+                  <button type="button" class="testimonial-dot" data-t-index="3" aria-label="View testimonial from Grace Olawale"></button>
+                </div>
               </div>
             </div>
           </div>
@@ -844,7 +1099,103 @@
             </h2>
           </div>
 
-          <div class="journal-grid" id="journalGrid"></div>
+          <div class="journal-grid" id="journalGrid">
+            <article class="journal-card">
+              <div>
+                <div class="journal-card-top">
+                  <span class="meta-accent">Web Performance</span>
+                  <span class="mono-num">01</span>
+                </div>
+                <h3 class="journal-title">
+                  Why Fast, Mobile-First Websites Win More Clients
+                </h3>
+                <p class="journal-excerpt">
+                  Heavy scripts and slow pages cost businesses leads every day. Clear layout hierarchy and fast loading turn visitors into real inquiries.
+                </p>
+              </div>
+              <div class="journal-footer">
+                <div class="meta-line">
+                  <span>Jun 14, 2026</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>4 min read</span>
+                </div>
+                <a
+                  href="./journal/speed-wins-clients.html"
+                  class="text-action-link"
+                >
+                  Read Essay
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="journal-card">
+              <div>
+                <div class="journal-card-top">
+                  <span class="meta-accent">UX Engineering</span>
+                  <span class="mono-num">02</span>
+                </div>
+                <h3 class="journal-title">
+                  Structuring Business &amp; School Portals Anyone Can Use
+                </h3>
+                <p class="journal-excerpt">
+                  Good web architecture removes guesswork. How we organize menus, search filters, and forms so first-time visitors never feel lost.
+                </p>
+              </div>
+              <div class="journal-footer">
+                <div class="meta-line">
+                  <span>May 22, 2026</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>5 min read</span>
+                </div>
+                <a
+                  href="./journal/navigable-portals.html"
+                  class="text-action-link"
+                >
+                  Read Essay
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="journal-card">
+              <div>
+                <div class="journal-card-top">
+                  <span class="meta-accent">Engineering Process</span>
+                  <span class="mono-num">03</span>
+                </div>
+                <h3 class="journal-title">
+                  From Wireframe to Live Deployment: Our Build Workflow
+                </h3>
+                <p class="journal-excerpt">
+                  A transparent look at how we take a website from initial discovery and prototype through development and Vercel launch.
+                </p>
+              </div>
+              <div class="journal-footer">
+                <div class="meta-line">
+                  <span>Apr 30, 2026</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>6 min read</span>
+                </div>
+                <a
+                  href="./journal/wireframe-to-production.html"
+                  class="text-action-link"
+                >
+                  Read Essay
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
@@ -903,9 +1254,15 @@
                     </svg>
                   </span>
                   <div>
-                    <span class="channel-label">Phone &amp; WhatsApp</span>
-                    <p class="channel-value mono-num">+234 812 7486 877</p>
-                    <p class="channel-value mono-num">+234 906 0133 921</p>
+                    <span class="channel-label">Business WhatsApp</span>
+                    <a
+                      href="https://wa.me/2349060133921"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="channel-value channel-link mono-num"
+                    >
+                      +234 906 0133 921
+                    </a>
                   </div>
                 </div>
 
@@ -925,7 +1282,7 @@
                     </svg>
                   </span>
                   <div>
-                    <span class="channel-label">Office Location</span>
+                    <span class="channel-label">Studio Location</span>
                     <p class="channel-value">
                       Idi Ayin, Ogun State, Nigeria
                     </p>
@@ -950,31 +1307,24 @@
                     <polyline points="7 10 12 15 17 10" />
                     <line x1="12" y1="15" x2="12" y2="3" />
                   </svg>
-                  Download CV (PDF)
-                </a>
-                <a
-                  href="./Ezekiel_Kolawole_CV.docx"
-                  download
-                  class="cv-btn cv-btn-secondary"
-                >
-                  <svg
-                    class="icon-xs"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                  >
-                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                    <polyline points="7 10 12 15 17 10" />
-                    <line x1="12" y1="15" x2="12" y2="3" />
-                  </svg>
-                  Download CV (DOCX)
+                  Download Founder CV (PDF)
                 </a>
               </div>
             </div>
 
             <div class="contact-form-col">
               <form id="contactForm" class="contact-form" novalidate>
+                <div class="sr-only-field" aria-hidden="true">
+                  <label for="contactHoney">Leave this field blank</label>
+                  <input
+                    id="contactHoney"
+                    name="_honey"
+                    type="text"
+                    tabindex="-1"
+                    autocomplete="off"
+                  />
+                </div>
+
                 <div class="form-two-col">
                   <div class="form-field">
                     <label for="contactName">Full Name</label>
@@ -1045,6 +1395,9 @@
                   >
                     Or email princevicky.official@gmail.com directly
                   </a>
+                  <p class="flash-poster-footnote">
+                    Protected against spam &middot; <a href="./privacy.html" class="direct-email-link">Privacy Policy</a>
+                  </p>
                 </div>
 
                 <div
@@ -1084,9 +1437,11 @@
         <nav aria-label="Footer navigation" class="footer-nav">
           <a href="#home">Home</a>
           <a href="#projects">Projects</a>
-          <a href="#about">Services</a>
+          <a href="#services">Services</a>
+          <a href="./services.html">All Packages</a>
           <a href="#blog">Journal</a>
           <a href="#contact">Contact</a>
+          <a href="./privacy.html">Privacy Policy</a>
         </nav>
 
         <p class="footer-copy">
@@ -1163,12 +1518,12 @@
     <aside
       class="santa-corner"
       id="santaCorner"
-      aria-label="Seasonal holiday greeting"
+      aria-hidden="true"
     >
       <div class="santa-card">
         <img
           src="./assets/images/santa_gift_badge_1797114287729.jpg"
-          alt="Santa Claus holding a blue and white holiday gift box"
+          alt=""
           loading="eager"
           decoding="sync"
           fetchpriority="high"
