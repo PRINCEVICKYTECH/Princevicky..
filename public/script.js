@@ -67,6 +67,19 @@
       liveUrl: 'https://acelearn-liard.vercel.app/',
     },
     {
+      id: 'tacags-official',
+      title: 'The Apostolic Church Assembly Grammar School (TACAGS)',
+      category: 'Portals & CMS',
+      year: '2026',
+      client: 'TACAGS, Idi Ayin, Ogun State',
+      deliverables: 'School Website · Online Admissions · Academics & Student Portal',
+      summary:
+        'Official school website and digital admissions hub for The Apostolic Church Assembly Grammar School in Idi Ayin, Ogun State, showcasing JSS 1–SSS 3 programmes, WAEC/NECO readiness, news, gallery, and portal login.',
+      outcome:
+        'Published live on Vercel with online admissions inquiries and student portal access.',
+      liveUrl: 'https://tacagsofficial-one.vercel.app/',
+    },
+    {
       id: 'university-portal',
       title: 'University Academic & Admissions Portal',
       category: 'Portals & CMS',
