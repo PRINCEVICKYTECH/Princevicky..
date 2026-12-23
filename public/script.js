@@ -71,10 +71,10 @@
       title: 'The Apostolic Church Assembly Grammar School (TACAGS)',
       category: 'Portals & CMS',
       year: '2026',
-      client: 'TACAGS, Idi Ayin, Ogun State',
+      client: 'TACAGS, Ogun State',
       deliverables: 'School Website · Online Admissions · Academics & Student Portal',
       summary:
-        'Official school website and digital admissions hub for The Apostolic Church Assembly Grammar School in Idi Ayin, Ogun State, showcasing JSS 1–SSS 3 programmes, WAEC/NECO readiness, news, gallery, and portal login.',
+        'Official school website and digital admissions hub for The Apostolic Church Assembly Grammar School in Ogun State, showcasing JSS 1–SSS 3 programmes, WAEC/NECO readiness, news, gallery, and portal login.',
       outcome:
         'Published live on Vercel with online admissions inquiries and student portal access.',
       liveUrl: 'https://tacagsofficial-one.vercel.app/',
@@ -146,7 +146,7 @@
     {
       name: 'Pastor Emmanuel Adebayo',
       role: 'Area Leadership',
-      organization: 'TACN Idi Ayin Area',
+      organization: 'TACN Area',
       projectType: 'Community Web Portal & Event Registration',
       quote:
         'PrinceVicky built a clean, easy-to-use event registration website that handled our regional gathering smoothly without confusing our older members.',
