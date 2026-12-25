@@ -80,6 +80,19 @@
       liveUrl: 'https://tacagsofficial-one.vercel.app/',
     },
     {
+      id: 'odilas-aluminium',
+      title: 'Odilas Aluminum Technology',
+      category: 'Business Websites',
+      year: '2026',
+      client: 'Odilas Aluminum Technology, Port Harcourt',
+      deliverables: 'Business Website · Fabrication Catalogue · WhatsApp Quote Flow',
+      summary:
+        'A responsive showcase website for Odilas Aluminum Technology in Port Harcourt, highlighting custom-fabricated aluminium windows, doors, office partitions, shopfronts, railings, and roofing with instant WhatsApp quote requests.',
+      outcome:
+        'Published live on Netlify with mobile-ready browsing and direct WhatsApp lead capture.',
+      liveUrl: 'https://odilas-aluminium.netlify.app/',
+    },
+    {
       id: 'university-portal',
       title: 'University Academic & Admissions Portal',
       category: 'Portals & CMS',
